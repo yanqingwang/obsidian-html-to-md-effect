@@ -2,6 +2,8 @@
 
 [English](#english) | [中文](#中文)
 
+---
+
 ## English
 
 Convert HTML files to clean Markdown in Obsidian — the reverse of MD to HTML Effectiveness.
@@ -66,10 +68,10 @@ npm run build  # production build
 node test-convert.js
 ```
 
-### Feedback
+### Issues & Feedback
 
 - GitHub Issues: https://github.com/yanqingwang/obsidian-html-to-md-effect/issues
-- Email: 289631530@qq.com
+- Email: wangyantsing@qq.com
 
 Please include your Obsidian version, plugin version, a description or screenshot, and the expected result.
 
@@ -78,6 +80,8 @@ Please include your Obsidian version, plugin version, a description or screensho
 MIT
 
 Copyright (c) 2026 rosswang (Heart and Road Ltd)
+
+---
 
 ## 中文
 
@@ -143,10 +147,10 @@ npm run build  # 生产构建
 node test-convert.js
 ```
 
-### 问题反馈
+### 问题与反馈
 
-- GitHub Issues：https://github.com/yanqingwang/obsidian-html-to-md-effect/issues
-- 邮箱：289631530@qq.com
+- GitHub Issues: https://github.com/yanqingwang/obsidian-html-to-md-effect/issues
+- 邮箱：wangyantsing@qq.com
 
 请尽量提供 Obsidian 版本、插件版本、问题描述或截图，以及预期结果。
 
